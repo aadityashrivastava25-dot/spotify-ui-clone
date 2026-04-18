@@ -10,3 +10,6 @@ Basic responsive design
 Tech Used:-
 HTML
 CSS
+
+Live Demo:-
+https://aadityashrivastava25-dot.github.io/spotify-ui-clone/
